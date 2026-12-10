@@ -5,7 +5,11 @@
   "name": "Vehicle Mod (Unofficial Fabric 26.3 Port of MrCrayfish's Vehicle Mod)",
   "description": "Unofficial Fabric 26.3 port of MrCrayfish's Vehicle Mod (original: 1.16.X branch, 0.45.2), licensed under GPL-3.0. This is a modified version: it was ported to Fabric / Minecraft 26.3 and changed on 2026-12-10 (see README.md). Do not report bugs to MrCrayfish or Phylogeny.",
   "authors": ["MrCrayfish"],
-  "contributors": ["Phylogeny"],
+  "contributors": ["Phylogeny", "Ploos (Fabric 26.3 port)"],
+  "contact": {
+    "sources": "https://github.com/Ploos0/mrcrayfish-vehicle-unofficial",
+    "issues": "https://github.com/Ploos0/mrcrayfish-vehicle-unofficial/issues"
+  },
   "license": "GPL-3.0-only",
   "icon": "assets/vehicle/icon.png",
   "environment": "*",

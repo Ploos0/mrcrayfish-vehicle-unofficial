@@ -187,7 +187,7 @@ public class GasPumpRenderer implements BlockEntityRenderer<GasPumpTopBlockEntit
         collector.submitCustomGeometry(pose, RenderTypes.entityCutout(HOSE_TEXTURE), (p, consumer) -> drawHose(state.spline, p, consumer, r, g, b));
 
         float finalLight = light;
-        collector.submitCustomGeometry(pose, RenderTypes.debugQuads(), (p, consumer) -> drawButtons(state, p.pose(), consumer, finalLight));
+        collector.submitCustomGeometry(pose, RenderTypes.entityCutout(HOSE_TEXTURE), (p, consumer) -> drawButtons(state, p, consumer, finalLight));
 
         if (state.screen != null) {
             submitScreen(state, pose, collector);
@@ -269,7 +269,8 @@ public class GasPumpRenderer implements BlockEntityRenderer<GasPumpTopBlockEntit
      * 0.8 piksel disari. Basilinca 0.6 piksel iceri gidip geri gelir (~6 tik). En son basilan tus turuncu, digerleri koyu gri.
      * Ekran modelinin on yuzu dondurulmus (blok yonune gore) pose icinde cizilir.
      */
-    private static void drawButtons(State state, org.joml.Matrix4fc matrix, VertexConsumer consumer, float light) {
+    private static void drawButtons(State state, PoseStack.Pose pose, VertexConsumer consumer, float light) {
+        org.joml.Matrix4fc matrix = pose.pose();
         float[] centers = {5.0F, 8.0F, 11.0F};
         float[] halfWidth = {1.5F, 1.4F, 1.4F};
         org.joml.Matrix4f m = new org.joml.Matrix4f(matrix);
@@ -289,25 +290,25 @@ public class GasPumpRenderer implements BlockEntityRenderer<GasPumpTopBlockEntit
             float r = (active ? 0.70F : 0.24F) * light;
             float g = (active ? 0.10F : 0.24F) * light;
             float b = (active ? 0.10F : 0.26F) * light;
-            quad(consumer, m, x0, y0, zFront, x1, y0, zFront, x1, y1, zFront, x0, y1, zFront, r, g, b);
-            quad(consumer, m, x0, y1, zBack, x1, y1, zBack, x1, y1, zFront, x0, y1, zFront, r * 0.9F, g * 0.9F, b * 0.9F);
-            quad(consumer, m, x0, y0, zBack, x1, y0, zBack, x1, y0, zFront, x0, y0, zFront, r * 0.6F, g * 0.6F, b * 0.6F);
-            quad(consumer, m, x0, y0, zBack, x0, y1, zBack, x0, y1, zFront, x0, y0, zFront, r * 0.75F, g * 0.75F, b * 0.75F);
-            quad(consumer, m, x1, y0, zBack, x1, y1, zBack, x1, y1, zFront, x1, y0, zFront, r * 0.75F, g * 0.75F, b * 0.75F);
+            quad(consumer, pose, m, x0, y0, zFront, x1, y0, zFront, x1, y1, zFront, x0, y1, zFront, r, g, b);
+            quad(consumer, pose, m, x0, y1, zBack, x1, y1, zBack, x1, y1, zFront, x0, y1, zFront, r * 0.9F, g * 0.9F, b * 0.9F);
+            quad(consumer, pose, m, x0, y0, zBack, x1, y0, zBack, x1, y0, zFront, x0, y0, zFront, r * 0.6F, g * 0.6F, b * 0.6F);
+            quad(consumer, pose, m, x0, y0, zBack, x0, y1, zBack, x0, y1, zFront, x0, y0, zFront, r * 0.75F, g * 0.75F, b * 0.75F);
+            quad(consumer, pose, m, x1, y0, zBack, x1, y1, zBack, x1, y1, zFront, x1, y0, zFront, r * 0.75F, g * 0.75F, b * 0.75F);
         }
     }
 
     /** Dortgen: iki yone de (ters sirayla) cizilir, boylece yuz yok sayma ayari fark etmez. */
-    private static void quad(VertexConsumer c, org.joml.Matrix4fc m, float ax, float ay, float az, float bx, float by, float bz,
+    private static void quad(VertexConsumer c, PoseStack.Pose pose, org.joml.Matrix4fc m, float ax, float ay, float az, float bx, float by, float bz,
                              float cx, float cy, float cz, float dx, float dy, float dz, float r, float g, float b) {
-        c.addVertex(m, ax, ay, az).setColor(r, g, b, 1.0F);
-        c.addVertex(m, bx, by, bz).setColor(r, g, b, 1.0F);
-        c.addVertex(m, cx, cy, cz).setColor(r, g, b, 1.0F);
-        c.addVertex(m, dx, dy, dz).setColor(r, g, b, 1.0F);
-        c.addVertex(m, dx, dy, dz).setColor(r, g, b, 1.0F);
-        c.addVertex(m, cx, cy, cz).setColor(r, g, b, 1.0F);
-        c.addVertex(m, bx, by, bz).setColor(r, g, b, 1.0F);
-        c.addVertex(m, ax, ay, az).setColor(r, g, b, 1.0F);
+        c.addVertex(m, ax, ay, az).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
+        c.addVertex(m, bx, by, bz).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
+        c.addVertex(m, cx, cy, cz).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
+        c.addVertex(m, dx, dy, dz).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
+        c.addVertex(m, dx, dy, dz).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
+        c.addVertex(m, cx, cy, cz).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
+        c.addVertex(m, bx, by, bz).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
+        c.addVertex(m, ax, ay, az).setColor(r, g, b, 1.0F).setUv(0.5F, 0.5F).setOverlay(OverlayTexture.NO_OVERLAY).setLight(0xF000F0).setNormal(pose, 0.0F, 1.0F, 0.0F);
     }
 
     /** Orijinal drawHose: egri boyunca 4 yuzlu boru. Her ornekte dogrultu (yaw/pitch) egrinin tegetinden; ilk/son uc orijinaldeki gibi komsu dogrultuyu kullanir. */

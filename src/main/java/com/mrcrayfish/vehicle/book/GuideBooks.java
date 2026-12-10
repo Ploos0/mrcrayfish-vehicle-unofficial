@@ -173,6 +173,9 @@ public final class GuideBooks {
             list.add(Filterable.passThrough(page));
         }
         stack.set(DataComponents.WRITTEN_BOOK_CONTENT, new WrittenBookContent(Filterable.passThrough(title), "Vehicle Mod", 0, list, true));
+        // Alt yazilar (yazar, 'Original' vb.) gorunmesin
+        stack.set(DataComponents.TOOLTIP_DISPLAY, new net.minecraft.world.item.component.TooltipDisplay(false,
+                new java.util.LinkedHashSet<>(java.util.List.of(DataComponents.WRITTEN_BOOK_CONTENT))));
         return stack;
     }
 

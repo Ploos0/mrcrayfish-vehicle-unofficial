@@ -20,6 +20,19 @@ public abstract class BoatEntity extends PoweredVehicleEntity {
 
     private static final double DEG_TO_RAD = 0.017453292519943295;
 
+    /** Govde yana yatma acisi (derece, Z ekseni): cizici (tekne/jet ski) ve yolcu ayni degeri kullanir. */
+    public float getTiltRoll(float partialTick) {
+        float speed = net.minecraft.util.Mth.lerp(partialTick, this.prevCurrentSpeed, this.currentSpeed) / this.getMaxSpeed();
+        float turn = net.minecraft.util.Mth.lerp(partialTick, this.prevTurnAngle, this.turnAngle) / this.getMaxTurnAngle();
+        return turn * speed * -15.0F;
+    }
+
+    /** Govde bas kalkma acisi (derece, X ekseni): gaza basinca on kalkar. */
+    public float getTiltPitch(float partialTick) {
+        float speed = net.minecraft.util.Mth.lerp(partialTick, this.prevCurrentSpeed, this.currentSpeed) / this.getMaxSpeed();
+        return -8.0F * Math.min(1.0F, speed);
+    }
+
     protected State state = State.IN_AIR;
     protected State previousState = State.IN_AIR;
     private double waterLevel;

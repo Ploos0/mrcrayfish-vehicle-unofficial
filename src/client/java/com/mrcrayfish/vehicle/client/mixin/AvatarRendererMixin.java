@@ -54,6 +54,24 @@ public abstract class AvatarRendererMixin {
             pose.translate((float) -d.x, (float) -d.y, (float) -d.z);
             return;
         }
+        if (vehicle instanceof com.mrcrayfish.vehicle.entity.BoatEntity boat) {
+            // Su araclari: yolcu, teknenin yana yatma + bas kalkma hareketiyle (cizici ile ayni aci/sira) birlikte doner
+            float bpt = Minecraft.getInstance().getDeltaTracker().getGameTimeDeltaPartialTick(false);
+            float roll = boat.getTiltRoll(bpt);
+            float pitch = boat.getTiltPitch(bpt);
+            if (roll == 0.0F && pitch == 0.0F) {
+                return;
+            }
+            Vec3 bd = boat.getPosition(bpt).subtract(player.getPosition(bpt));
+            float byaw = boat.getRenderYaw(bpt);
+            pose.translate((float) bd.x, (float) bd.y, (float) bd.z);
+            pose.rotateDegrees(Axis.YP, -byaw);
+            pose.rotateDegrees(Axis.ZP, roll);
+            pose.rotateDegrees(Axis.XP, pitch);
+            pose.rotateDegrees(Axis.YP, byaw);
+            pose.translate((float) -bd.x, (float) -bd.y, (float) -bd.z);
+            return;
+        }
         if (!(vehicle instanceof MopedEntity || vehicle instanceof MiniBikeEntity || vehicle instanceof DirtBikeEntity)) {
             return;
         }

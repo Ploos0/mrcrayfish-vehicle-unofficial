@@ -84,6 +84,38 @@ public abstract class CameraMixin {
         this.matrixPropertiesDirty |= 3;
     }
 
+    /** Su araclari 1. sahis: kamera teknenin yana yatma + bas kalkma hareketiyle (cizici ile ayni aci/sira) birlikte doner. */
+    @Inject(method = "alignWithEntity(F)V", at = @At("TAIL"))
+    private void vehicle$boatCamera(float partialTick, CallbackInfo ci) {
+        if (this.detached || this.entity == null || this.entity != Minecraft.getInstance().player) {
+            return;
+        }
+        if (!(this.entity.getVehicle() instanceof com.mrcrayfish.vehicle.entity.BoatEntity boat)) {
+            return;
+        }
+        float roll = boat.getTiltRoll(partialTick);
+        float pitch = boat.getTiltPitch(partialTick);
+        if (roll == 0.0F && pitch == 0.0F) {
+            return;
+        }
+        float yaw = (float) Math.toRadians(boat.getRenderYaw(partialTick));
+        float rz = (float) Math.toRadians(roll);
+        float rx = (float) Math.toRadians(pitch);
+        Vec3 pos = boat.getPosition(partialTick);
+        Vector3f v = new Vector3f((float) (this.position.x - pos.x), (float) (this.position.y - pos.y), (float) (this.position.z - pos.z));
+        v.rotateY(yaw);
+        v.rotateX(rx);
+        v.rotateZ(rz);
+        v.rotateY(-yaw);
+        this.setPosition(new Vec3(pos.x + v.x, pos.y + v.y, pos.z + v.z));
+        Quaternionf q = new Quaternionf().rotateY(-yaw).rotateZ(rz).rotateX(rx).rotateY(yaw);
+        this.rotation.premul(q);
+        q.transform(this.forwards);
+        q.transform(this.up);
+        q.transform(this.left);
+        this.matrixPropertiesDirty |= 3;
+    }
+
     @Inject(method = "alignWithEntity(F)V", at = @At("TAIL"))
     private void vehicle$planeCamera(float partialTick, CallbackInfo ci) {
         if (this.detached || this.entity == null || this.entity != Minecraft.getInstance().player) {

@@ -1,0 +1,20 @@
+# Build / tool output
+build/
+.gradle/
+out/
+run/
+.idea/
+.vscode/
+*.iml
+*.log
+log.txt
+runlog*.txt
+
+# Original mod archive (not ours to redistribute here) and backups
+*.zip
+yedek*/
+pending_data/
+
+# Private development notes (contain local paths)
+PORTING.md
+SORUNLAR.md

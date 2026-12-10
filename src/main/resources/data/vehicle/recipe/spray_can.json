@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IDI",
+    "IWI",
+    "III"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "D": "#c:dyes/white",
+    "W": "minecraft:bucket"
+  },
+  "result": {
+    "id": "vehicle:spray_can"
+  }
+}

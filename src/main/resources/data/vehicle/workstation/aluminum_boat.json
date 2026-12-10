@@ -1,0 +1,14 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:aluminum_boat",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 80
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 10
+    }
+  ]
+}

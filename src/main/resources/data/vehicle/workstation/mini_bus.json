@@ -1,0 +1,26 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:mini_bus",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 128
+    },
+    {
+      "ingredient": "minecraft:gray_wool",
+      "count": 5
+    },
+    {
+      "ingredient": "#c:glass_panes",
+      "count": 9
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 12
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "vehicle:vehicle/nozzle",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -15766
+      }
+    ]
+  }
+}

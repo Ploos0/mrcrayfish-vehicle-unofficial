@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "vehicle:vehicle/key_hole",
+    "tints": [ { "type": "minecraft:dye", "default": -1 } ]
+  }
+}

@@ -1,0 +1,13 @@
+﻿{
+  "model": {
+    "type": "minecraft:model",
+    "model": "vehicle:vehicle/aluminum_boat_body",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -1
+      }
+    ]
+  }
+}
+

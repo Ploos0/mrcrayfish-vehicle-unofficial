@@ -1,0 +1,7 @@
+title=Receitas
+intro=Os veículos são feitos na Estação de trabalho (materiais do seu inventário). Depois: receitas da bancada. Os nomes dos itens seguem o idioma do jogo.
+workstation=Estação de trabalho
+crafting=Bancada
+smithing=Mesa de ferraria
+spray_title=Lata de Spray
+spray=Combine uma Lata de Spray com corantes na bancada. Para recarregar, combine com uma Lata de Spray sem cor.

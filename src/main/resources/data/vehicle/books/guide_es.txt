@@ -1,0 +1,47 @@
+Guía del Vehicle Mod
+# Vehicle Mod
+Coches, motos, barcos, aviones y remolques. Este libro explica lo básico y los extras de esta versión.
+----
+# Construir
+Coloca un Puesto de Trabajo y haz clic derecho. Elige un vehículo: los materiales salen de tu inventario. Cambia piezas con la Llave Inglesa en una Plataforma.
+----
+# Conducir
+Clic derecho en un vehículo para subir. W/S: acelerar y frenar. A/D: girar. H: claxon. C: siguiente asiento libre. Ctrl izq.: enganchar remolque.
+----
+# Derrape y aviones
+Mantén Espacio al girar con un vehículo terrestre para derrapar. Avión: Espacio = morro arriba, Sprint = morro abajo.
+----
+# Combustible
+Un anillo en pantalla muestra tu depósito. Llénalo con un Bidón o en una Estación de Gas.
+----
+# Estación de Gas
+1 Clic derecho en la entrada del depósito: se quita el tapón.
+2 Toma la manguera del surtidor y haz clic derecho en la entrada.
+3 En la pantalla pon la Cantidad, pulsa Llenar y luego Parar.
+----
+# Estación de Gas 2
+Cuelga la manguera en el surtidor y vuelve a poner el tapón. El surtidor necesita combustible en su depósito.
+----
+# Extras
+Velocímetro (BPS) arriba a la izquierda al conducir. Mantén SHIFT sobre objetos del vehículo para ver info. El Martillo ahora es un arma.
+----
+# Extras 2
+Ciclomotor: con un Cofre en la mano, clic derecho en la parte trasera para añadir un baúl. La Llave Inglesa lo quita. Los remolques llevan objetos.
+----
+# Extras 3
+En primera persona la cámara del avión se inclina con él. Un avión vacío rueda el doble en el suelo. Cada vehículo tiene su propio tono de bocina y consumo. Los vehículos de remolque muestran una barra de remolque. Ciclomotor, minimoto y moto de cross: mantén Ctrl izquierdo al acelerar para hacer un caballito. En moto, la vista en primera persona también se inclina hacia atrás en un caballito.
+----
+# Extras 4
+El Tapón cabe en cualquier vehículo y abierto muestra un agujero oscuro. El kart y la minimoto también lo tienen. El Bidón se enchufa en la entrada y el combustible fluye solo; con la entrada abierta se derrama. Un anillo muestra el depósito.
+----
+# Extras 5
+El surtidor tiene pantalla, 3 botones, ajuste de cantidad y enlace al vehículo; no se da la manguera mientras llena. El contacto siempre se ve y se dibuja la llave puesta.
+----
+# Extras 6
+SHIFT sobre un Spray muestra los nombres de pinturas. La Mesa de trabajo y el surtidor se pintan. Las vistas previas de la mesa se ajustan por vehículo; en Creativo construir no es gratis. Incluye archivo de idioma turco, de configuración y /vehiclebook.
+----
+# Ajustes
+config/vehicle.properties activa o desactiva combustible, daño, recoger vehículos y más. Reinicia el juego tras editar.
+----
+# Libros
+Escribe /vehiclebook y un código de idioma (en tr de fr es ru pt hi az) en el chat para recibir los libros otra vez. No hacen falta trucos.

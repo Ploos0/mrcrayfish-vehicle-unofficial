@@ -1,0 +1,1 @@
+{"textures":{"hole":"minecraft:block/black_concrete"},"elements":[{"from":[6,5,8.6],"to":[10,11,8.6],"faces":{"south":{"texture":"#hole","uv":[0,0,4,4]}}}]}

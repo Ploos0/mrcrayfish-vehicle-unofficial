@@ -1,0 +1,7 @@
+title=Reseptlər
+intro=Nəqliyyat İş Masasında qurulur (materiallar inventardan götürülür). Sonra istehsal masası reseptləri gəlir. Əşya adları oyun dilində görünür.
+workstation=İş Masası
+crafting=İstehsal masası
+smithing=Dəmirçi masası
+spray_title=Sprey Qutusu
+spray=İstehsal masasında Sprey Qutusunu boyalarla birləşdirin. Yenidən doldurmaq üçün rəngsiz Sprey Qutusu ilə birləşdirin.

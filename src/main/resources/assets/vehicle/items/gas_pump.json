@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "vehicle:item/gas_pump",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -15766
+      }
+    ]
+  }
+}

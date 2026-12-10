@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "HRH",
+    "IEI"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "R": "minecraft:redstone_block",
+    "H": "minecraft:hopper",
+    "E": "vehicle:iron_electric_engine"
+  },
+  "result": {
+    "id": "vehicle:fluid_mixer"
+  }
+}

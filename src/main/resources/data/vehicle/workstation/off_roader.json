@@ -1,0 +1,26 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:off_roader",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 128
+    },
+    {
+      "ingredient": "minecraft:black_wool",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:glass_panes",
+      "count": 6
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 12
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 24
+    }
+  ]
+}

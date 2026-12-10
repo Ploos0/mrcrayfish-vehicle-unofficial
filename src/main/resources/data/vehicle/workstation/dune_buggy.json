@@ -1,0 +1,18 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:dune_buggy",
+  "materials": [
+    {
+      "ingredient": "minecraft:yellow_concrete",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:blue_concrete",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:red_concrete",
+      "count": 2
+    }
+  ]
+}

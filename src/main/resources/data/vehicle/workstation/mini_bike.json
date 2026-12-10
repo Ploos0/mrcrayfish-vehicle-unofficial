@@ -1,0 +1,14 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:mini_bike",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 24
+    },
+    {
+      "ingredient": "minecraft:black_wool",
+      "count": 2
+    }
+  ]
+}

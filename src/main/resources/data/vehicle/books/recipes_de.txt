@@ -1,0 +1,7 @@
+title=Rezepte
+intro=Fahrzeuge werden am Arbeitsplatz gebaut (Material aus dem Inventar). Danach folgen die Werkbank-Rezepte. Item-Namen richten sich nach deiner Spielsprache.
+workstation=Arbeitsplatz
+crafting=Werkbank
+smithing=Schmiedetisch
+spray_title=Sprühdose
+spray=Kombiniere eine Sprühdose mit Farbstoffen in der Werkbank. Zum Nachfüllen kombiniere sie mit einer ungefärbten Sprühdose.

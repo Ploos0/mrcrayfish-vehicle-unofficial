@@ -1,0 +1,47 @@
+Vehicle Mod Rehberi
+# Vehicle Mod
+Araba, motor, tekne, uçak ve römork. Bu kitap temelleri ve bu sürümün ekstralarını anlatır.
+----
+# Üretim
+Bir İş Tezgâhı koy ve sağ tıkla. Aracı seç: malzemeler envanterinden alınır. Parça değiştirmek için Kriko başında İngiliz Anahtarı kullan.
+----
+# Sürüş
+Araca sağ tıkla ve bin. W/S: gaz ve fren. A/D: direksiyon. H: korna. C: sıradaki boş koltuk. Sol Ctrl: römork bağla.
+----
+# Drift ve Uçak
+Kara aracında dönerken Boşluk'a basılı tut: drift atarsın. Uçak: Boşluk = burun yukarı, Sprint = burun aşağı.
+----
+# Yakıt
+Ekrandaki halka deponu gösterir. Bidonla ya da Benzin Pompası'ndan doldur.
+----
+# Benzin Pompası
+1 Depo girişine sağ tıkla: Depo Kapağı çıkar.
+2 Pompadan tabancayı al, girişe sağ tıkla.
+3 Pompa ekranında Miktarı ayarla, Doldur'a, sonra Dur'a bas.
+----
+# Benzin Pompası 2
+Tabancayı pompaya geri as, Depo Kapağını girişe tak. Pompanın deposunda yakıt olmalı.
+----
+# Ekstralar
+Sürerken sol üstte hız (BPS) görünür. Araç eşyalarının üstünde SHIFT'e basılı tut: bilgi görürsün. Çekiç artık silah.
+----
+# Ekstralar 2
+Moped: elinde Sandık varken arkasına sağ tıkla, bagaj olur. İngiliz Anahtarı söker. Römorklar eşya taşır.
+----
+# Ekstralar 3
+Uçakta birinci şahıs kamera uçakla birlikte yatar. Sürücüsüz uçak yerde 2 kat uzun kayar. Her aracın kornası ve yakıt tüketimi farklıdır. Çekici araçlarda römork çubuğu görünür. Moped, mini bike ve dirt bike: gaza basarken Sol Ctrl ile ön tekeri kaldırırsın. Motosiklette ön kalkınca 1. şahıs görüşün de arkaya yatar.
+----
+# Ekstralar 4
+Depo Kapağı her araca takılır; açıkken koyu delik görünür. Go-kart ve mini bike'ta da var. Bidon girişe takılır, yakıt kendi akar; açık girişte yakıt dökülür. Halka göstergesi depoyu gösterir.
+----
+# Ekstralar 5
+Pompada ekran, 3 tuş, miktar ayarı ve araca bağlama var; dolum sürerken tabanca verilmez. Kontak her zaman görünür, takılı anahtar da çizilir.
+----
+# Ekstralar 6
+Sprey kutusunda SHIFT ile boya adları görünür. İş Tezgâhı ve Pompa boyanabilir. Tezgâhtaki araç önizlemesi araca göre ayarlı; Yaratıcı modda yapım bedava değil. Türkçe dil dosyası, ayar dosyası ve /vehiclebook var.
+----
+# Ayarlar
+config/vehicle.properties yakıt, hasar, araç alma gibi şeyleri açıp kapatır. Düzenledikten sonra oyunu yeniden aç.
+----
+# Kitaplar
+Sohbete /vehiclebook ve dil kodu yaz (en tr de fr es ru pt hi az): kitapları yeniden alırsın. Hile gerekmez.

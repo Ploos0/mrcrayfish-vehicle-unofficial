@@ -1,0 +1,47 @@
+Vehicle-Mod-Anleitung
+# Vehicle Mod
+Autos, Bikes, Boote, Flugzeuge und Anhänger. Dieses Buch erklärt die Grundlagen und die Extras dieser Version.
+----
+# Bauen
+Stelle einen Arbeitsplatz auf und rechtsklicke ihn. Wähle ein Fahrzeug: Das Material kommt aus deinem Inventar. Teile tauschst du mit dem Schraubenschlüssel an einer Hebebühne.
+----
+# Fahren
+Rechtsklick aufs Fahrzeug zum Einsteigen. W/S: Gas und Bremse. A/D: lenken. H: Hupe. C: nächster freier Sitz. Strg links: Anhänger koppeln.
+----
+# Driften und Flug
+Halte beim Lenken eines Landfahrzeugs die Leertaste: Du driftest. Flugzeug: Leertaste = Nase hoch, Sprint = Nase runter.
+----
+# Treibstoff
+Ein Ring auf dem Bildschirm zeigt den Tank. Fülle ihn mit einem Kanister oder an einer Zapfsäule.
+----
+# Zapfsäule
+1 Rechtsklick auf den Tankstutzen: Der Tankdeckel geht ab.
+2 Nimm die Zapfpistole von der Säule und rechtsklicke den Stutzen.
+3 Am Display Menge einstellen, Füllen, dann Stopp drücken.
+----
+# Zapfsäule 2
+Hänge die Pistole zurück und setze den Tankdeckel wieder auf. Die Zapfsäule braucht Treibstoff im Tank.
+----
+# Extras
+Tacho (BPS) oben links beim Fahren. SHIFT über Fahrzeug-Items zeigt Infos. Der Hammer ist jetzt eine Waffe.
+----
+# Extras 2
+Moped: Mit einer Truhe in der Hand hinten rechtsklicken, dann hat es einen Kofferraum. Der Schraubenschlüssel entfernt ihn. Anhänger tragen Items.
+----
+# Extras 3
+In der Ich-Perspektive neigt sich die Kamera mit dem Flugzeug. Ein leeres Flugzeug rollt am Boden doppelt so weit. Jedes Fahrzeug hat eigene Hupentonhöhe und eigenen Verbrauch. Zugfahrzeuge zeigen eine Anhängerkupplung. Moped, Minibike und Dirtbike: Beim Gasgeben Strg links halten für ein Wheelie. Beim Wheelie kippt auch die Ich-Ansicht nach hinten.
+----
+# Extras 4
+Ein Tankdeckel passt an jedes Fahrzeug und zeigt offen ein dunkles Loch. Auch Gokart und Minibike haben einen. Ein Kanister wird in den Stutzen gesteckt, der Treibstoff fließt von selbst; offener Stutzen verschüttet Treibstoff. Ein Ring zeigt den Tank.
+----
+# Extras 5
+Die Zapfsäule hat einen Bildschirm, 3 Tasten, Mengeneinstellung und Fahrzeugverbindung; während des Tankens gibt es die Pistole nicht. Das Zündschloss ist immer sichtbar, der steckende Schlüssel wird gezeichnet.
+----
+# Extras 6
+SHIFT über einer Spraydose zeigt die Farbnamen. Werkbank und Zapfsäule lassen sich färben. Die Vorschau in der Werkbank ist pro Fahrzeug angepasst; im Kreativmodus ist Bauen nicht gratis. Türkische Sprachdatei, Konfigdatei und /vehiclebook sind dabei.
+----
+# Einstellungen
+config/vehicle.properties schaltet Treibstoff, Schaden, Fahrzeuge aufnehmen u. a. ein oder aus. Danach das Spiel neu starten.
+----
+# Bücher
+Tippe /vehiclebook und einen Sprachcode (en tr de fr es ru pt hi az) in den Chat, um die Bücher erneut zu bekommen. Keine Cheats nötig.

@@ -1,0 +1,14 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:go_kart",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 48
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 4
+    }
+  ]
+}

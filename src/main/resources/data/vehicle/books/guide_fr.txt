@@ -1,0 +1,47 @@
+Guide du Vehicle Mod
+# Vehicle Mod
+Voitures, motos, bateaux, avions et remorques. Ce livre présente les bases et les extras de cette version.
+----
+# Construire
+Pose une Station de Travail et fais un clic droit. Choisis un véhicule : les matériaux viennent de ton inventaire. Change les pièces avec la Clé de serrage sur un Cric.
+----
+# Conduire
+Clic droit sur un véhicule pour monter. W/S : accélérer, freiner. A/D : tourner. H : klaxon. C : siège libre suivant. Ctrl gauche : atteler.
+----
+# Drift et avions
+Maintiens Espace en tournant avec un véhicule terrestre pour dériver. Avion : Espace = nez en haut, Sprint = nez en bas.
+----
+# Carburant
+Un anneau à l'écran montre ton réservoir. Remplis-le avec un Jerrican ou à une Pompe à Essence.
+----
+# Pompe à Essence
+1 Clic droit sur la trappe : le bouchon s'enlève.
+2 Prends le pistolet de la pompe et fais un clic droit sur la trappe.
+3 Sur l'écran, règle la Quantité, appuie sur Remplir, puis Stop.
+----
+# Pompe à Essence 2
+Raccroche le pistolet à la pompe et remets le bouchon. La pompe a besoin de carburant dans son réservoir.
+----
+# Extras
+Compteur (BPS) en haut à gauche en conduisant. Maintiens SHIFT sur les objets du véhicule pour des infos. Le Marteau est maintenant une arme.
+----
+# Extras 2
+Mobylette : un Coffre en main, clic droit à l'arrière pour ajouter un coffre. La Clé de serrage l'enlève. Les remorques portent des objets.
+----
+# Extras 3
+À la première personne, la caméra de l'avion s'incline avec lui. Un avion vide roule deux fois plus loin au sol. Chaque véhicule a son klaxon et sa consommation. Les véhicules tracteurs montrent une barre de remorquage. Mobylette, mini-moto et moto cross : maintiens Ctrl gauche en accélérant pour faire un wheeling. À moto, la vue à la première personne bascule aussi en arrière pendant un wheeling.
+----
+# Extras 4
+Le Bouchon va sur tout véhicule et montre un trou sombre ouvert. Kart et mini-moto en ont un aussi. Le Jerricane se branche à l'orifice et le carburant coule seul ; orifice ouvert, il se répand. Un anneau montre le réservoir.
+----
+# Extras 5
+La pompe a un écran, 3 boutons, un réglage de quantité et un lien au véhicule ; pas de pistolet pendant le remplissage. Le contact est toujours visible et la clé insérée est dessinée.
+----
+# Extras 6
+SHIFT sur une Bombe de peinture montre les noms de peintures. L'Établi et la pompe se peignent. Les aperçus de l'établi sont ajustés par véhicule ; en Créatif la fabrication n'est pas gratuite. Fichier de langue turc, de configuration et /vehiclebook inclus.
+----
+# Réglages
+config/vehicle.properties active ou coupe carburant, dégâts, ramassage de véhicules, etc. Redémarre le jeu après modification.
+----
+# Livres
+Tape /vehiclebook et un code de langue (en tr de fr es ru pt hi az) dans le chat pour reprendre les livres. Pas besoin de triche.

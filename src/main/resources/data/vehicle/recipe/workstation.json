@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "GCG",
+    "GGG"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "G": "#c:ingots/gold",
+    "C": "minecraft:crafting_table"
+  },
+  "result": {
+    "id": "vehicle:workstation"
+  }
+}

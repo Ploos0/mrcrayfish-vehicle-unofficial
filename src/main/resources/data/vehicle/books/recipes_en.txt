@@ -1,0 +1,7 @@
+title=Recipes
+intro=Vehicles are built at the Workstation (materials come from your inventory). After them: crafting table recipes. Item names follow your game language.
+workstation=Workstation
+crafting=Crafting table
+smithing=Smithing table
+spray_title=Spray Can
+spray=Combine a Spray Can with dyes in a crafting table. To refill it, combine it with a non-colored Spray Can.

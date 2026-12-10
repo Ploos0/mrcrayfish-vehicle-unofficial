@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "vehicle:item/workstation",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -15766
+      }
+    ]
+  }
+}

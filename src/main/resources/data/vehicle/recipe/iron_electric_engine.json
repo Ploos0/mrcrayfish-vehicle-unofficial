@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "TBT",
+    "IPI"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "R": "minecraft:repeater",
+    "T": "minecraft:redstone_torch",
+    "P": "vehicle:panel",
+    "B": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "vehicle:iron_electric_engine"
+  }
+}

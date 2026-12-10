@@ -1,0 +1,18 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:dirt_bike",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 32
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:gray_wool",
+      "count": 2
+    }
+  ]
+}

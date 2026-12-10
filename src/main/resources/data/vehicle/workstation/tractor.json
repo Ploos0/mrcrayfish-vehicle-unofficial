@@ -1,0 +1,22 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:tractor",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 128
+    },
+    {
+      "ingredient": "minecraft:black_wool",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 8
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 16
+    }
+  ]
+}

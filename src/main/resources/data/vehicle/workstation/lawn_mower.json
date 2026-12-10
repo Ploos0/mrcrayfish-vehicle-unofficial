@@ -1,0 +1,18 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:lawn_mower",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 48
+    },
+    {
+      "ingredient": "minecraft:black_wool",
+      "count": 4
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 8
+    }
+  ]
+}

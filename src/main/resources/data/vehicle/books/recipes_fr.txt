@@ -1,0 +1,7 @@
+title=Recettes
+intro=Les véhicules se construisent à la Station de Travail (matériaux pris dans l'inventaire). Ensuite : recettes de l'établi. Les noms d'objets suivent la langue du jeu.
+workstation=Station de Travail
+crafting=Établi
+smithing=Table de forge
+spray_title=Bombe de Peinture
+spray=Combine une Bombe de Peinture avec des teintures à l'établi. Pour la recharger, combine-la avec une Bombe de Peinture sans couleur.

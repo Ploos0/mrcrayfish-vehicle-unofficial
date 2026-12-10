@@ -1,0 +1,47 @@
+Guia do Vehicle Mod
+# Vehicle Mod
+Carros, motos, barcos, aviões e reboques. Este livro explica o básico e os extras desta versão.
+----
+# Construir
+Coloque uma Estação de trabalho e clique com o botão direito. Escolha um veículo: os materiais saem do seu inventário. Troque peças com a Chave inglesa em um Macaco Hidráulico.
+----
+# Dirigir
+Botão direito no veículo para entrar. W/S: acelerar e frear. A/D: virar. H: buzina. C: próximo assento livre. Ctrl esquerdo: engatar reboque.
+----
+# Drift e aviões
+Segure Espaço ao virar num veículo terrestre para derrapar. Avião: Espaço = nariz para cima, Sprint = nariz para baixo.
+----
+# Combustível
+Um anel na tela mostra o tanque. Encha com um Galão de Combustível ou numa Bomba de Gasolina.
+----
+# Bomba de Gasolina
+1 Botão direito na entrada do tanque: a tampa sai.
+2 Pegue o bico da bomba e clique com o botão direito na entrada.
+3 Na tela da bomba, defina a Quantidade, aperte Encher e depois Parar.
+----
+# Bomba de Gasolina 2
+Pendure o bico de volta na bomba e recoloque a tampa. A bomba precisa de combustível no tanque.
+----
+# Extras
+Velocímetro (BPS) no canto superior esquerdo ao dirigir. Segure SHIFT sobre itens de veículo para ver informações. O Martelo agora é uma arma.
+----
+# Extras 2
+Moto pequena: com um Baú na mão, clique com o botão direito atrás para adicionar um porta-malas. A Chave inglesa remove. Reboques carregam itens.
+----
+# Extras 3
+Em primeira pessoa, a câmera do avião inclina com ele. Um avião vazio desliza o dobro no chão. Cada veículo tem seu tom de buzina e consumo. Veículos de reboque mostram uma barra de engate. Moto pequena, mini moto e moto de trilha: segure Ctrl esquerdo ao acelerar para empinar. Na moto, a visão em primeira pessoa também inclina para trás ao empinar.
+----
+# Extras 4
+A Tampa serve em qualquer veículo e aberta mostra um buraco escuro. Kart e mini moto também têm. O Galão encaixa na entrada e o combustível flui sozinho; entrada aberta derrama combustível. Um anel mostra o tanque.
+----
+# Extras 5
+A bomba tem tela, 3 botões, ajuste de quantidade e ligação ao veículo; o bico não sai durante o abastecimento. A ignição sempre aparece e a chave inserida é desenhada.
+----
+# Extras 6
+SHIFT sobre a Lata de spray mostra os nomes das tintas. Bancada e bomba podem ser pintadas. As prévias da bancada têm tamanho por veículo; no Criativo construir não é grátis. Inclui arquivo de idioma turco, de configuração e /vehiclebook.
+----
+# Configurações
+config/vehicle.properties liga ou desliga combustível, dano, pegar veículos e mais. Reinicie o jogo após editar.
+----
+# Livros
+Digite /vehiclebook e um código de idioma (en tr de fr es ru pt hi az) no chat para receber os livros de novo. Sem precisar de cheats.

@@ -1,0 +1,7 @@
+title=Recetas
+intro=Los vehículos se construyen en el Puesto de Trabajo (materiales de tu inventario). Después: recetas de la mesa de crafteo. Los nombres de objetos siguen el idioma del juego.
+workstation=Puesto de Trabajo
+crafting=Mesa de crafteo
+smithing=Mesa de herrería
+spray_title=Lata de Aerosol
+spray=Combina una Lata de Aerosol con tintes en la mesa de crafteo. Para recargarla, combínala con una Lata de Aerosol sin color.

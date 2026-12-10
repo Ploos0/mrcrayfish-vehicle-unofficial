@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I",
+    "G",
+    "W"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "G": "#c:ingots/gold",
+    "W": "minecraft:black_wool"
+  },
+  "result": {
+    "id": "vehicle:wrench"
+  }
+}

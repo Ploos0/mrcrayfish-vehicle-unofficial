@@ -1,0 +1,14 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:shopping_cart",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:iron_bars",
+      "count": 4
+    }
+  ]
+}

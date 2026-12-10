@@ -1,0 +1,296 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "left": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "left": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "right": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "left": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "left": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "right": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "left": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_left",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "left": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_left",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "right": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_right",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_right",
+        "y": 0
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "left": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "left": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "right": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "vehicle:block/boost_pad_trim_right",
+        "y": 90
+      }
+    }
+  ]
+}

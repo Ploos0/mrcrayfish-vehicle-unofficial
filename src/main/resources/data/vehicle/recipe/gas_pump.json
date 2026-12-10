@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "GPG",
+    "IFI"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "R": "minecraft:redstone_block",
+    "P": "minecraft:hopper",
+    "F": "vehicle:fuel_drum",
+    "G": "#c:ingots/gold"
+  },
+  "result": {
+    "id": "vehicle:gas_pump"
+  }
+}
+

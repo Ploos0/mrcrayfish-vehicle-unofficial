@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.mrcrayfish.vehicle.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AvatarRendererMixin",
+    "CameraMixin",
+    "CrackLayerMixin",
+    "HeadLimitMixin",
+    "FirstPersonHandsMixin",
+    "FuelHandShakeMixin",
+    "MinecraftUseMixin",
+    "PlayerItemInHandLayerMixin",
+    "PlayerModelMixin",
+    "VehicleShakeStateMixin",
+    "VehicleShakeDispatcherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

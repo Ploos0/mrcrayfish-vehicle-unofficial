@@ -1,0 +1,26 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:golf_cart",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 80
+    },
+    {
+      "ingredient": "minecraft:iron_bars",
+      "count": 4
+    },
+    {
+      "ingredient": "minecraft:white_wool",
+      "count": 8
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 12
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 16
+    }
+  ]
+}

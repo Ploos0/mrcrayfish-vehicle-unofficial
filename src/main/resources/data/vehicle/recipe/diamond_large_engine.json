@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " U ",
+    "UEU",
+    " U "
+  ],
+  "key": {
+    "U": "#c:gems/diamond",
+    "E": "vehicle:gold_large_engine"
+  },
+  "result": {
+    "id": "vehicle:diamond_large_engine"
+  }
+}

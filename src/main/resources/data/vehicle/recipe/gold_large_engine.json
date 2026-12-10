@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " U ",
+    "UEU",
+    " U "
+  ],
+  "key": {
+    "U": "#c:ingots/gold",
+    "E": "vehicle:iron_large_engine"
+  },
+  "result": {
+    "id": "vehicle:gold_large_engine"
+  }
+}

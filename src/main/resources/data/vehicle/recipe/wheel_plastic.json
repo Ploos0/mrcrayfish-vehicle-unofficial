@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WLW",
+    "LIL",
+    "WLW"
+  ],
+  "key": {
+    "W": "minecraft:blue_concrete",
+    "L": "minecraft:leather",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "vehicle:plastic_wheel",
+    "count": 1
+  }
+}

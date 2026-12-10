@@ -1,0 +1,47 @@
+Vehicle Mod Guide
+# Vehicle Mod
+Cars, bikes, boats, planes and trailers. This book covers the basics and the extras of this version.
+----
+# Building
+Place a Workstation and right click it. Pick a vehicle: the materials are taken from your inventory. Use a Wrench at a Jack to change parts.
+----
+# Driving
+Right click a vehicle to get in. W/S: gas and brake. A/D: steer. H: horn. C: next free seat. Left Ctrl: hitch a trailer.
+----
+# Drift and Planes
+Hold Space while turning on a land vehicle to drift. Planes: Space = nose up, Sprint = nose down.
+----
+# Fuel
+A ring on screen shows your tank. Fill it with a Jerry Can or at a Gas Pump.
+----
+# Gas Pump
+1 Right click the fuel port: the Fuel Cap comes off.
+2 Take the nozzle from the pump and right click the port.
+3 On the pump screen set the Amount, press Fill, then Stop.
+----
+# Gas Pump 2
+Hang the nozzle back on the pump and put the Fuel Cap back on the port. The pump needs fuel in its tank.
+----
+# Extras
+Speedometer (BPS) at the top left while driving. Hold SHIFT over vehicle items for info. The Hammer is now a weapon.
+----
+# Extras 2
+Moped: hold a Chest and right click its rear to add a trunk. A Wrench removes it. Trailers carry items.
+----
+# Extras 3
+In first person, a plane's camera rolls with the plane. An empty plane rolls twice as far on the ground. Each vehicle has its own horn pitch and fuel use. Towing vehicles show a tow bar. Moped, mini bike and dirt bike: hold Left Ctrl while accelerating to pop a wheelie. On a bike, the first person view also tilts back during a wheelie.
+----
+# Extras 4
+A Fuel Cap fits any vehicle and shows a dark hole when open. Go-kart and mini bike have one too. A Jerry Can plugs into the port and fuel flows by itself; an open port spills fuel. A ring gauge shows the tank.
+----
+# Extras 5
+The pump has a screen, 3 buttons, an amount setting and vehicle linking; the nozzle can't be taken while filling. The ignition is always visible and the inserted key is drawn.
+----
+# Extras 6
+SHIFT on a Spray Can shows its paint names. Workstation and pump can be painted. Workstation vehicle previews are sized per vehicle; Creative crafting is not free. Turkish language file, config file and /vehiclebook are included.
+----
+# Settings
+config/vehicle.properties turns fuel, damage, picking up vehicles and more on or off. Restart the game after editing.
+----
+# Books
+Type /vehiclebook and a language code (en tr de fr es ru pt hi az) in chat to get these books again. No cheats needed.

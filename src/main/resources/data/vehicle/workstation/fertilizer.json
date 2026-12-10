@@ -1,0 +1,14 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:fertilizer",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 36
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 8
+    }
+  ]
+}

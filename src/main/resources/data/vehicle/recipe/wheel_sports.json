@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WLW",
+    "LIL",
+    "WLW"
+  ],
+  "key": {
+    "W": "minecraft:black_wool",
+    "L": "minecraft:leather",
+    "I": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "vehicle:sports_wheel",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:smart_car",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 80
+    },
+    {
+      "ingredient": "minecraft:black_wool",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:glass_panes",
+      "count": 6
+    },
+    {
+      "ingredient": "minecraft:redstone",
+      "count": 8
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 16
+    }
+  ]
+}

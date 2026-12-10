@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=east,opened=false": { "model": "vehicle:block/vehicle_crate" },
+    "facing=east,opened=true": { "model": "vehicle:block/vehicle_crate" },
+    "facing=north,opened=false": { "model": "vehicle:block/vehicle_crate" },
+    "facing=north,opened=true": { "model": "vehicle:block/vehicle_crate" },
+    "facing=south,opened=false": { "model": "vehicle:block/vehicle_crate" },
+    "facing=south,opened=true": { "model": "vehicle:block/vehicle_crate" },
+    "facing=west,opened=false": { "model": "vehicle:block/vehicle_crate" },
+    "facing=west,opened=true": { "model": "vehicle:block/vehicle_crate" }
+  }
+}

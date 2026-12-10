@@ -1,0 +1,22 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:moped",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 36
+    },
+    {
+      "ingredient": "minecraft:iron_bars",
+      "count": 2
+    },
+    {
+      "ingredient": "minecraft:black_wool",
+      "count": 4
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 6
+    }
+  ]
+}

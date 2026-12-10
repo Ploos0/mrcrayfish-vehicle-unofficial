@@ -1,0 +1,47 @@
+Vehicle Mod Bələdçisi
+# Vehicle Mod
+Avtomobil, motosiklet, qayıq, təyyarə və qoşqu. Bu kitab əsasları və bu versiyanın əlavələrini izah edir.
+----
+# Qurmaq
+İş Masası qoyub sağ klikləyin. Nəqliyyat seçin: materiallar inventarınızdan götürülür. Hissələri dəyişmək üçün Domkratda Açardan istifadə edin.
+----
+# Sürmək
+Minmək üçün nəqliyyata sağ klikləyin. W/S: qaz və əyləc. A/D: sükan. H: siqnal. C: növbəti boş oturacaq. Sol Ctrl: qoşqunu qoşun.
+----
+# Drift və təyyarə
+Quru nəqliyyatda dönərkən Boşluğu basılı saxlayın: drift edərsiniz. Təyyarə: Boşluq = burun yuxarı, Sprint = burun aşağı.
+----
+# Yanacaq
+Ekrandakı halqa çəninizi göstərir. Kanistr ilə və ya Benzin Pompasında doldurun.
+----
+# Benzin Pompası
+1 Yanacaq girişinə sağ klikləyin: qapaq çıxır.
+2 Pompadan tapançanı götürün və girişə sağ klikləyin.
+3 Pompa ekranında Miqdarı seçin, Doldur, sonra Dayan düyməsini basın.
+----
+# Benzin Pompası 2
+Tapançanı pompaya asın və qapağı yenidən taxın. Pompanın çənində yanacaq olmalıdır.
+----
+# Əlavələr
+Sürərkən yuxarı solda sürət (BPS) görünür. Məlumat üçün nəqliyyat əşyalarının üzərində SHIFT basılı saxlayın. Çəkic indi silahdır.
+----
+# Əlavələr 2
+Moped: əlinizdə Sandıq ilə arxasına sağ klikləyin, baqaj olur. Açar onu çıxarır. Qoşqular əşya daşıyır.
+----
+# Əlavələr 3
+Birinci şəxsdə təyyarənin kamerası onunla birlikdə əyilir. Boş təyyarə yerdə 2 dəfə uzağa sürüşür. Hər nəqliyyatın öz siqnal tonu və sərfi var. Dartan nəqliyyatda qoşqu çubuğu görünür. Moped, mini bayk və kross motosikl: qaz verərkən sol Ctrl basılı saxlayın, ön təkər qalxır. Motosiklətdə ön təkər qalxanda birinci şəxs görüntüsü də arxaya əyilir.
+----
+# Əlavələr 4
+Qapaq istənilən nəqliyyata taxılır, açıq olanda tünd dəlik görünür. Karting və mini bayklarda da var. Kanistr girişə taxılır, yanacaq özü axır; açıq giriş yanacağı tökür. Üzük çəni göstərir.
+----
+# Əlavələr 5
+Pompada ekran, 3 düymə, miqdar ayarı və nəqliyyata qoşulma var; doldurma zamanı tapança verilmir. Alışdırma həmişə görünür, taxılı açar çəkilir.
+----
+# Əlavələr 6
+Sprey qutusu üzərində SHIFT boya adlarını göstərir. İş Masası və pompa boyana bilər. İş masasında önbaxış ölçüləri nəqliyyata görə düzəlib; Yaradıcı rejimdə düzəltmə pulsuz deyil. Türk dil faylı, ayar faylı və /vehiclebook var.
+----
+# Ayarlar
+config/vehicle.properties yanacaq, zərər, nəqliyyatı götürmə və s. açıb-söndürür. Dəyişdikdən sonra oyunu yenidən başladın.
+----
+# Kitablar
+Kitabları yenidən almaq üçün çata /vehiclebook və dil kodu (en tr de fr es ru pt hi az) yazın. Kod (cheat) lazım deyil.

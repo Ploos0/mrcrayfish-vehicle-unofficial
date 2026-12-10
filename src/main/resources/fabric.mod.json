@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicle",
+  "version": "${version}",
+  "name": "Vehicle Mod (Unofficial Fabric 26.3 Port of MrCrayfish's Vehicle Mod)",
+  "description": "Unofficial Fabric 26.3 port of MrCrayfish's Vehicle Mod (original: 1.16.X branch, 0.45.2), licensed under GPL-3.0. This is a modified version: it was ported to Fabric / Minecraft 26.3 and changed on 2026-12-10 (see README.md). Do not report bugs to MrCrayfish or Phylogeny.",
+  "authors": ["MrCrayfish"],
+  "contributors": ["Phylogeny"],
+  "license": "GPL-3.0-only",
+  "icon": "assets/vehicle/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mrcrayfish.vehicle.VehicleMod"],
+    "client": ["com.mrcrayfish.vehicle.client.VehicleModClient"]
+  },
+  "mixins": [
+    { "config": "vehicle.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

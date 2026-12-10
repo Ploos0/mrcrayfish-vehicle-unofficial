@@ -1,0 +1,14 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:seeder",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 42
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 8
+    }
+  ]
+}

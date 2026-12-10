@@ -1,0 +1,7 @@
+{
+  "parent": "vehicle:block/fuel_drum",
+  "textures": {
+    "particle": "vehicle:model/industrial_fuel_drum",
+    "fuel_drum": "vehicle:model/industrial_fuel_drum"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IFI",
+    "III"
+  ],
+  "key": {
+    "I": "#c:ingots/gold",
+    "F": "vehicle:fuel_drum"
+  },
+  "result": {
+    "id": "vehicle:industrial_fuel_drum"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "vehicle:workstation",
+  "vehicle": "vehicle:speed_boat",
+  "materials": [
+    {
+      "ingredient": "#c:ingots/iron",
+      "count": 80
+    },
+    {
+      "ingredient": "minecraft:black_wool",
+      "count": 8
+    },
+    {
+      "ingredient": "#c:glass_panes",
+      "count": 4
+    },
+    {
+      "ingredient": "vehicle:panel",
+      "count": 10
+    }
+  ]
+}

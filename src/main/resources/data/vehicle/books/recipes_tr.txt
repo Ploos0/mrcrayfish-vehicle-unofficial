@@ -1,0 +1,7 @@
+title=Tarifler
+intro=Araçlar İş Tezgâhı'nda yapılır (malzemeler envanterinden alınır). Sonra el işi masası tarifleri gelir. Eşya adları oyun dilinde görünür.
+workstation=İş Tezgâhı
+crafting=Üretim masası
+smithing=Demirci masası
+spray_title=Sprey Boya
+spray=Üretim masasında Sprey Boya'yı boyalarla birleştir. Yeniden doldurmak için renksiz bir Sprey Boya ile birleştir.

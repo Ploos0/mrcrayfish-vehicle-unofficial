@@ -7,7 +7,6 @@ Original work by MrCrayfish; original credits also go to Phylogeny.
 **This port is not affiliated with, made, endorsed or supported by MrCrayfish or Phylogeny.**
 Please do not report problems with this port to them; use the issues of this repository instead.
 
-This project is non-commercial: no ads, no donations, no sales.
 If MrCrayfish (or another rights holder) asks me to take this repository down, I will remove it.
 
 ## License

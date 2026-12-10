@@ -1,5 +1,7 @@
 # MrCrayfish's Vehicle Mod (Unofficial Fabric 26.3 Port)
 
+I've always loved MrCrayfish's Vehicle Mod, so I ported it to Fabric 26.3 with some changes and extras, so it can live on in modern Minecraft.
+
 This is an **UNOFFICIAL** port of [MrCrayfish's Vehicle Mod](https://curseforge.com/minecraft/mc-mods/mrcrayfishs-vehicle-mod)
 (original 1.16.X branch, version 0.45.2) to Fabric for Minecraft 26.3.
 
